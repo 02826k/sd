@@ -1,0 +1,398 @@
+{
+ "machines": {
+  "4": "Rig25BaToki",
+  "23": "Rig25BaHoshino",
+  "28": "Rig25BaSakurako",
+  "32": "Rig25BaNeru",
+  "33": "Rig25BaKei",
+  "50": "Rig25BaShiroko",
+  "56": "Rig25BaMine",
+  "58": "Rig25BaAru",
+  "59": "Rig25BaWakamo",
+  "64": "Rig25BaMidori",
+  "68": "Rig25BaNoa",
+  "80": "Rig25BaSaori",
+  "81": "Rig25BaHaruna",
+  "83": "Rig25BaAzusa",
+  "85": "Rig25BaHibiki",
+  "90": "Rig25BaRenge",
+  "92": "Rig25BaArisu",
+  "94": "Rig25BaHare",
+  "95": "Rig25BaKuroko",
+  "97": "Rig25BaNonomi",
+  "99": "Rig25BaKaho",
+  "101": "Rig25BaNozomi",
+  "113": "Rig25BaAsuna",
+  "118": "Rig25BaYuuka",
+  "121": "Rig25BaMiyako",
+  "122": "Rig25BaRio",
+  "127": "Rig25BaMegu",
+  "131": "Rig25BaMoe",
+  "132": "Rig25BaSeia",
+  "138": "Rig25BaAtsuko",
+  "140": "Rig25BaKazusa",
+  "147": "Rig25BaReisa",
+  "153": "Rig25BaKikyou",
+  "154": "Rig25BaMutsuki",
+  "216": "Rig25BaHinaSf",
+  "217": "Rig25BaAko"
+ },
+ "names": {
+  "4": "토키 (아비 에슈흐)",
+  "23": "임전 호시노",
+  "28": "아이돌 사쿠라코",
+  "32": "네루",
+  "33": "케이",
+  "50": "시로코",
+  "56": "미네",
+  "58": "아루",
+  "59": "와카모",
+  "64": "미도리",
+  "68": "노아",
+  "80": "사오리",
+  "81": "하루나",
+  "83": "아즈사",
+  "85": "응원단 히비키",
+  "90": "렌게",
+  "92": "아리스",
+  "94": "캠핑 하레",
+  "95": "시로코*테러",
+  "97": "노노미",
+  "99": "카호",
+  "101": "노조미",
+  "113": "아스나",
+  "118": "유우카",
+  "121": "미야코",
+  "122": "전투복 리오",
+  "127": "메구",
+  "131": "수영복 모에",
+  "132": "세이아",
+  "138": "아츠코",
+  "140": "카즈사",
+  "147": "레이사",
+  "153": "키쿄",
+  "154": "무츠키",
+  "216": "히나",
+  "217": "아코"
+ },
+ "models": {
+  "Rig25BaToki": {
+   "model": "models/Rig25BaToki.model.glb",
+   "motion": "models/Rig25BaToki.motion.glb",
+   "config": "models/Rig25BaToki.model.json",
+   "weights": "models/Rig25BaToki.weights.json",
+   "hash": "8bfccc44093b7fff"
+  },
+  "Rig25BaHoshino": {
+   "model": "models/Rig25BaHoshino.model.glb",
+   "motion": "models/Rig25BaHoshino.motion.glb",
+   "config": "models/Rig25BaHoshino.model.json",
+   "weights": "models/Rig25BaHoshino.weights.json",
+   "hash": "f6f6a5181426de0b"
+  },
+  "Rig25BaSakurako": {
+   "model": "models/Rig25BaSakurako.model.glb",
+   "motion": "models/Rig25BaSakurako.motion.glb",
+   "config": "models/Rig25BaSakurako.model.json",
+   "weights": "models/Rig25BaSakurako.weights.json",
+   "hash": "d848d0b81f6aa2f7"
+  },
+  "Rig25BaNeru": {
+   "model": "models/Rig25BaNeru.model.glb",
+   "motion": "models/Rig25BaNeru.motion.glb",
+   "config": "models/Rig25BaNeru.model.json",
+   "weights": "models/Rig25BaNeru.weights.json",
+   "hash": "dde1efeaa73e7908"
+  },
+  "Rig25BaKei": {
+   "model": "models/Rig25BaKei.model.glb",
+   "motion": "models/Rig25BaKei.motion.glb",
+   "config": "models/Rig25BaKei.model.json",
+   "weights": "models/Rig25BaKei.weights.json",
+   "hash": "76a50aa5e13606a1"
+  },
+  "Rig25BaShiroko": {
+   "model": "models/Rig25BaShiroko.model.glb",
+   "motion": "models/Rig25BaShiroko.motion.glb",
+   "config": "models/Rig25BaShiroko.model.json",
+   "weights": "models/Rig25BaShiroko.weights.json",
+   "hash": "2d6beab36fe04a75"
+  },
+  "Rig25BaMine": {
+   "model": "models/Rig25BaMine.model.glb",
+   "motion": "models/Rig25BaMine.motion.glb",
+   "config": "models/Rig25BaMine.model.json",
+   "weights": "models/Rig25BaMine.weights.json",
+   "hash": "626db5fe2bc0b55e"
+  },
+  "Rig25BaAru": {
+   "model": "models/Rig25BaAru.model.glb",
+   "motion": "models/Rig25BaAru.motion.glb",
+   "config": "models/Rig25BaAru.model.json",
+   "weights": "models/Rig25BaAru.weights.json",
+   "hash": "483c514039fca965"
+  },
+  "Rig25BaWakamo": {
+   "model": "models/Rig25BaWakamo.model.glb",
+   "motion": "models/Rig25BaWakamo.motion.glb",
+   "config": "models/Rig25BaWakamo.model.json",
+   "weights": "models/Rig25BaWakamo.weights.json",
+   "hash": "adb6ff1eacbd93a5"
+  },
+  "Rig25BaMidori": {
+   "model": "models/Rig25BaMidori.model.glb",
+   "motion": "models/Rig25BaMidori.motion.glb",
+   "config": "models/Rig25BaMidori.model.json",
+   "weights": "models/Rig25BaMidori.weights.json",
+   "hash": "a34858cd058c1c2a"
+  },
+  "Rig25BaNoa": {
+   "model": "models/Rig25BaNoa.model.glb",
+   "motion": "models/Rig25BaNoa.motion.glb",
+   "config": "models/Rig25BaNoa.model.json",
+   "weights": "models/Rig25BaNoa.weights.json",
+   "hash": "107a076a4739303a"
+  },
+  "Rig25BaSaori": {
+   "model": "models/Rig25BaSaori.model.glb",
+   "motion": "models/Rig25BaSaori.motion.glb",
+   "config": "models/Rig25BaSaori.model.json",
+   "weights": "models/Rig25BaSaori.weights.json",
+   "hash": "8c626a7d8c9d2d16"
+  },
+  "Rig25BaHaruna": {
+   "model": "models/Rig25BaHaruna.model.glb",
+   "motion": "models/Rig25BaHaruna.motion.glb",
+   "config": "models/Rig25BaHaruna.model.json",
+   "weights": "models/Rig25BaHaruna.weights.json",
+   "hash": "9177f04caf60e449"
+  },
+  "Rig25BaAzusa": {
+   "model": "models/Rig25BaAzusa.model.glb",
+   "motion": "models/Rig25BaAzusa.motion.glb",
+   "config": "models/Rig25BaAzusa.model.json",
+   "weights": "models/Rig25BaAzusa.weights.json",
+   "hash": "598785232cb18ebf"
+  },
+  "Rig25BaHibiki": {
+   "model": "models/Rig25BaHibiki.model.glb",
+   "motion": "models/Rig25BaHibiki.motion.glb",
+   "config": "models/Rig25BaHibiki.model.json",
+   "weights": "models/Rig25BaHibiki.weights.json",
+   "hash": "e10094168ab5ea66"
+  },
+  "Rig25BaRenge": {
+   "model": "models/Rig25BaRenge.model.glb",
+   "motion": "models/Rig25BaRenge.motion.glb",
+   "config": "models/Rig25BaRenge.model.json",
+   "weights": "models/Rig25BaRenge.weights.json",
+   "hash": "8e00cf01385d64e8"
+  },
+  "Rig25BaArisu": {
+   "model": "models/Rig25BaArisu.model.glb",
+   "motion": "models/Rig25BaArisu.motion.glb",
+   "config": "models/Rig25BaArisu.model.json",
+   "weights": "models/Rig25BaArisu.weights.json",
+   "hash": "f4d31b377a6a46e1"
+  },
+  "Rig25BaHare": {
+   "model": "models/Rig25BaHare.model.glb",
+   "motion": "models/Rig25BaHare.motion.glb",
+   "config": "models/Rig25BaHare.model.json",
+   "weights": "models/Rig25BaHare.weights.json",
+   "hash": "e0718f025f5b6fac"
+  },
+  "Rig25BaKuroko": {
+   "model": "models/Rig25BaKuroko.model.glb",
+   "motion": "models/Rig25BaKuroko.motion.glb",
+   "config": "models/Rig25BaKuroko.model.json",
+   "weights": "models/Rig25BaKuroko.weights.json",
+   "hash": "0e4bc32c051c61c0"
+  },
+  "Rig25BaNonomi": {
+   "model": "models/Rig25BaNonomi.model.glb",
+   "motion": "models/Rig25BaNonomi.motion.glb",
+   "config": "models/Rig25BaNonomi.model.json",
+   "weights": "models/Rig25BaNonomi.weights.json",
+   "hash": "e117138b33e1c749"
+  },
+  "Rig25BaKaho": {
+   "model": "models/Rig25BaKaho.model.glb",
+   "motion": "models/Rig25BaKaho.motion.glb",
+   "config": "models/Rig25BaKaho.model.json",
+   "weights": "models/Rig25BaKaho.weights.json",
+   "hash": "8f97bdf70ce39b6e"
+  },
+  "Rig25BaNozomi": {
+   "model": "models/Rig25BaNozomi.model.glb",
+   "motion": "models/Rig25BaNozomi.motion.glb",
+   "config": "models/Rig25BaNozomi.model.json",
+   "weights": "models/Rig25BaNozomi.weights.json",
+   "hash": "dc2121677078c4c0"
+  },
+  "Rig25BaAsuna": {
+   "model": "models/Rig25BaAsuna.model.glb",
+   "motion": "models/Rig25BaAsuna.motion.glb",
+   "config": "models/Rig25BaAsuna.model.json",
+   "weights": "models/Rig25BaAsuna.weights.json",
+   "hash": "d8aec789e5b53410"
+  },
+  "Rig25BaYuuka": {
+   "model": "models/Rig25BaYuuka.model.glb",
+   "motion": "models/Rig25BaYuuka.motion.glb",
+   "config": "models/Rig25BaYuuka.model.json",
+   "weights": "models/Rig25BaYuuka.weights.json",
+   "hash": "47279b7765046d82"
+  },
+  "Rig25BaMiyako": {
+   "model": "models/Rig25BaMiyako.model.glb",
+   "motion": "models/Rig25BaMiyako.motion.glb",
+   "config": "models/Rig25BaMiyako.model.json",
+   "weights": "models/Rig25BaMiyako.weights.json",
+   "hash": "4d1a1666e9569fac"
+  },
+  "Rig25BaRio": {
+   "model": "models/Rig25BaRio.model.glb",
+   "motion": "models/Rig25BaRio.motion.glb",
+   "config": "models/Rig25BaRio.model.json",
+   "weights": "models/Rig25BaRio.weights.json",
+   "hash": "c9c35cfb5dc968e5"
+  },
+  "Rig25BaMegu": {
+   "model": "models/Rig25BaMegu.model.glb",
+   "motion": "models/Rig25BaMegu.motion.glb",
+   "config": "models/Rig25BaMegu.model.json",
+   "weights": "models/Rig25BaMegu.weights.json",
+   "hash": "f0371e0f5feb9a44"
+  },
+  "Rig25BaMoe": {
+   "model": "models/Rig25BaMoe.model.glb",
+   "motion": "models/Rig25BaMoe.motion.glb",
+   "config": "models/Rig25BaMoe.model.json",
+   "weights": "models/Rig25BaMoe.weights.json",
+   "hash": "e464b822fddcd957"
+  },
+  "Rig25BaSeia": {
+   "model": "models/Rig25BaSeia.model.glb",
+   "motion": "models/Rig25BaSeia.motion.glb",
+   "config": "models/Rig25BaSeia.model.json",
+   "weights": "models/Rig25BaSeia.weights.json",
+   "hash": "9c7845fc0d8d81c6"
+  },
+  "Rig25BaAtsuko": {
+   "model": "models/Rig25BaAtsuko.model.glb",
+   "motion": "models/Rig25BaAtsuko.motion.glb",
+   "config": "models/Rig25BaAtsuko.model.json",
+   "weights": "models/Rig25BaAtsuko.weights.json",
+   "hash": "26cd1fe8ee6d9a0e"
+  },
+  "Rig25BaKazusa": {
+   "model": "models/Rig25BaKazusa.model.glb",
+   "motion": "models/Rig25BaKazusa.motion.glb",
+   "config": "models/Rig25BaKazusa.model.json",
+   "weights": "models/Rig25BaKazusa.weights.json",
+   "hash": "facd4e0c4b571e5f"
+  },
+  "Rig25BaReisa": {
+   "model": "models/Rig25BaReisa.model.glb",
+   "motion": "models/Rig25BaReisa.motion.glb",
+   "config": "models/Rig25BaReisa.model.json",
+   "weights": "models/Rig25BaReisa.weights.json",
+   "hash": "e0b10e5b4140a293"
+  },
+  "Rig25BaKikyou": {
+   "model": "models/Rig25BaKikyou.model.glb",
+   "motion": "models/Rig25BaKikyou.motion.glb",
+   "config": "models/Rig25BaKikyou.model.json",
+   "weights": "models/Rig25BaKikyou.weights.json",
+   "hash": "bb81240040cb3714"
+  },
+  "Rig25BaMutsuki": {
+   "model": "models/Rig25BaMutsuki.model.glb",
+   "motion": "models/Rig25BaMutsuki.motion.glb",
+   "config": "models/Rig25BaMutsuki.model.json",
+   "weights": "models/Rig25BaMutsuki.weights.json",
+   "hash": "a4c285ae78408784"
+  },
+  "Rig25BaHinaSf": {
+   "model": "models/Rig25BaHinaSf.model.glb",
+   "motion": "models/Rig25BaHinaSf.motion.glb",
+   "config": "models/Rig25BaHinaSf.model.json",
+   "weights": "models/Rig25BaHinaSf.weights.json",
+   "hash": "0bfdbee433ef03b3"
+  },
+  "Rig25BaAko": {
+   "model": "models/Rig25BaAko.model.glb",
+   "motion": "models/Rig25BaAko.motion.glb",
+   "config": "models/Rig25BaAko.model.json",
+   "weights": "models/Rig25BaAko.weights.json",
+   "hash": "8d97673ce82e67c9"
+  }
+ },
+ "maps": {
+  "100002": {
+   "glb": "maps/Map100002.glb",
+   "hash": "03af1d6716bc2c34"
+  },
+  "100003": {
+   "glb": "maps/Map100003.glb",
+   "hash": "dd48bf9099a1e91b"
+  },
+  "100005": {
+   "glb": "maps/Map100005.glb",
+   "hash": "046e0fc9177b10cc"
+  },
+  "100010": {
+   "glb": "maps/Map100010.glb",
+   "hash": "ddbfd7b86a72dae2"
+  },
+  "100011": {
+   "glb": "maps/Map100011.glb",
+   "hash": "f5b162fb0aea6da0"
+  },
+  "100012": {
+   "glb": "maps/Map100012.glb",
+   "hash": "4c1524fd7314ed53"
+  },
+  "100013": {
+   "glb": "maps/Map100013.glb",
+   "hash": "81e3a1bb39edb5b7"
+  },
+  "100014": {
+   "glb": "maps/Map100014.glb",
+   "hash": "bf1011b04edaf62f"
+  },
+  "100021": {
+   "glb": "maps/Map100021.glb",
+   "hash": "0c1e74c990009de3"
+  },
+  "100032": {
+   "glb": "maps/Map100032.glb",
+   "hash": "17897babb24de879"
+  },
+  "100033": {
+   "glb": "maps/Map100033.glb",
+   "hash": "da4b3b527e7e2f1a"
+  },
+  "100034": {
+   "glb": "maps/Map100034.glb",
+   "hash": "3f209b5905896c61"
+  },
+  "100037": {
+   "glb": "maps/Map100037.glb",
+   "hash": "13452b6066ede027"
+  },
+  "100046": {
+   "glb": "maps/Map100046.glb",
+   "hash": "b8145319b890078d"
+  },
+  "100049": {
+   "glb": "maps/Map100049.glb",
+   "hash": "e952633bb89d6ca3"
+  },
+  "100053": {
+   "glb": "maps/Map100053.glb",
+   "hash": "615acd01d9248900"
+  }
+ }
+}
